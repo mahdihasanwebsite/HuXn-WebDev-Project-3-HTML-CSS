@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: teal;
+}
+
+.card {
+    width: 500px;
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    line-height: 25px;
+   
+}
+
+
+/* SCROLBAR */
+
+::-webkit-scrollbar {
+    background-color: rgb(244, 242, 247);
+    width: 10px;
+    border: 2px solid white;
+}
+
+::-webkit-scrollbar-thumb {
+   background: linear-gradient(red, blue);
+    border-radius: 50px;
+}
